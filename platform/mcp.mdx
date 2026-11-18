@@ -63,7 +63,7 @@ MCP (Model Context Protocol) is an open standard that lets AI assistants securel
 - 🤝 **Register sponsorship contracts**: It reads a contract, creates the sponsor, and sets up the package with price and period
 - ✅ **Review drafts**: It lists draft valuations, summarizes them, and approves after your confirmation
 - 📊 **Inventory overview**: It summarizes your sponsorship items, categories, tiers, and events
-- 📁 **Organize documents**: It lists your documents and folders, fetches download links, and organizes documents into folders
+- 📁 **Documents**: It lists your documents, fetches download links, and renames documents
 - ✉️ **Send proposals**: It emails a sponsorship proposal to the sponsor's contacts (admin toggle required)
 - 📈 **Analytics**: It summarizes your sponsorship revenue trend, package pipeline, and top sponsors (Enterprise plan)
 
@@ -156,9 +156,9 @@ The MCP tab includes a ready-made **AI instructions** card — a short guide you
 
 ### Documents
 
-- **Browse**: List documents and the full folder structure, filter by folder or document type
+- **Browse**: List documents, filter by document type
 - **Download links**: Get a secure, time-limited download link for uploaded files
-- **Organize**: Create folders, rename documents, and move documents between folders (uploading files happens in the Valiyou app, not via MCP)
+- **Rename**: Change a document's title (uploading files happens in the Valiyou app, not via MCP)
 
 ### Organization Context (Read-Only)
 
@@ -218,9 +218,9 @@ An Admin can enable deletion per organization:
 
 <Warning>
   **Deletion is permanent**: When enabled, the AI assistant can permanently delete valuations,
-  sponsors, packages, documents, and folders (deleting a sponsor also deletes its packages).
-  Assistants are instructed to always confirm with you first, but we recommend keeping this off
-  unless you actively need it.
+  sponsors, packages, and documents (deleting a sponsor also deletes its packages). Assistants are
+  instructed to always confirm with you first, but we recommend keeping this off unless you actively
+  need it.
 </Warning>
 
 ## Allowing Proposal Sending (Admin Setting)
@@ -379,8 +379,7 @@ The AI assistant is always limited by the connected user's permissions:
 
 <Accordion title="Can the AI assistant upload files to Documents?">
   No. Uploading files is not possible via MCP — uploads happen in the Valiyou app. The assistant can
-  list documents and folders, fetch download links for uploaded files, and organize documents
-  (create folders, rename, move).
+  list documents, fetch download links for uploaded files, and rename or delete documents.
 </Accordion>
 
 <Accordion title="What are the AI instructions and do I need them?">
@@ -416,6 +415,10 @@ The AI assistant is always limited by the connected user's permissions:
 </AccordionGroup>
 
 ## Changelog
+
+### November 18, 2026 (v1.3)
+
+- **Documents**: Folders are no longer available via MCP — the assistant lists, renames, deletes and fetches download links for documents
 
 ### October 4, 2026 (v1.2)
 
