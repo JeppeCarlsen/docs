@@ -69,7 +69,8 @@ Each user card displays:
 **User Information (Left)**:
 
 - **Email Address**: Primary identifier (bold, medium text)
-- **Status Badge**: Active (green) or Pending (yellow) with dot indicator
+- **Status Badge**: Active (green) or Pending (yellow) with dot indicator. Guest users show
+  "Active · Guest" or "Pending · Guest" (see [Guest Users](#guest-users))
 - **Joined Date**: "Joined DD/MM/YYYY" format
 - **Last Session**: "Last session X ago" (active users only)
 
@@ -114,6 +115,7 @@ Each user card displays:
   │  └☑ Methods
   ├─ Sponsorships
   │  ├☑ Sponsors
+  │  │  └☑ Sponsor Valuations
   │  ├☑ Packages
   │  ├☑ Library
   │  ├☑ Proposals
@@ -282,6 +284,13 @@ Control what team members can access and do in your organization.
 - Manage brand indicators
 - Edit brand multiplier
 
+**Sponsor Valuations**:
+
+- Create and edit [partnership valuations](/sponsorships/partnership-valuations) for sponsors
+- Invite and manage the sponsors' guest users
+- Requires the Sponsors permission as well
+- Approving still requires Approver
+
 **Users**:
 
 - Invite and manage team members
@@ -397,6 +406,53 @@ Control what team members can access and do in your organization.
 - Action: Check Settings, Plugins, Log, API (now has all)
 - After: User automatically gets [Admin, ... all]
 
+## Guest Users
+
+If your organisation shares [partnership valuations](/sponsorships/partnership-valuations) with
+sponsors (Enterprise), the sponsors' people appear on this page as **guest users**, together with
+your team members. Guest users only have read-only access to the approved partnership valuations of
+the sponsors you give them, and nothing else.
+
+### Guest User Cards
+
+Guest users use the same cards as team members, with these differences:
+
+**One status chip**, where the colour is the status:
+
+| Chip                          | Colour | Meaning                                                   |
+| ----------------------------- | ------ | --------------------------------------------------------- |
+| **Active · Guest**            | Green  | The guest user has accepted and has access                |
+| **Pending · Guest**           | Yellow | Invited, the invitation is not accepted yet               |
+| **Awaiting approval · Guest** | Blue   | A guest user asked for access for a colleague; you decide |
+
+**Access instead of Permissions**: guest users never get permissions. Their card has an
+**Access (N)** section instead. Expand it to see every sponsor the guest user has access to:
+
+- **Remove** next to a sponsor removes access to that sponsor only. The guest user stays in your
+  organisation; with no sponsors left, the section shows "No access".
+- Sponsors with an invitation that is not accepted yet show "Invitation pending".
+- Remove is shown to users with the Sponsor Valuations permission.
+
+**Revoke** removes the guest user altogether, with access to all sponsors.
+
+### Requests from Guest Users
+
+A request card (**Awaiting approval · Guest**) shows who asked, for which sponsor and when, with
+two buttons:
+
+- **Approve**: sends the invitation, or gives an existing guest user access at once
+- **Reject**: closes the request
+
+Approving and rejecting requires the Sponsor Valuations permission.
+
+<Info>
+  **No Team Seats**: guest users do not count towards your seat limit. Their number is unlimited and
+  shown separately on [Usage](/platform/billing/usage).
+</Info>
+
+Guest users are invited from the sponsor's **Guest users** tab. See
+[Partnership Valuations](/sponsorships/partnership-valuations#inviting-a-guest-user).
+
 ## Removing Users
 
 Remove team members or cancel pending invitations.
@@ -493,6 +549,7 @@ Organization plans have seat limits for team members.
 - **Active Users**: Count towards limit
 - **Pending Invitations**: Count towards limit
 - **Owner**: Always counts (cannot be removed)
+- **Guest Users**: Do not count (unlimited)
 
 **Plan Limits**:
 
@@ -734,6 +791,13 @@ Different permissions control access to team management:
   link (usually valid for 1 hour) to reset their password. Users can also request password resets
   themselves via the login page—this admin feature is helpful when users can't find or didn't
   receive the reset email.
+</Accordion>
+
+<Accordion title="What are guest users?">
+  Guest users are a sponsor's own people who see the partnership valuations you share with that
+  sponsor, read-only. They are invited from the sponsor's Guest users tab, appear on Platform →
+  Users with the chip "Active · Guest", have an Access section instead of Permissions, and do not
+  use Team Seats. See Partnership Valuations for details.
 </Accordion>
 
 <Accordion title="What's the difference between Admin and User Management permissions?">

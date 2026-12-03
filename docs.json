@@ -37,6 +37,7 @@
         "group": "Sponsorships",
         "pages": [
           "sponsorships/sponsors",
+          "sponsorships/partnership-valuations",
           "sponsorships/packages",
           "sponsorships/inventory/inventory",
           "sponsorships/inventory/settings",
@@ -50,6 +51,7 @@
         "group": "Platform",
         "pages": [
           "platform/team-management",
+          "platform/guest-users",
           "platform/company",
           "platform/audit-log",
           "platform/settings/general",
