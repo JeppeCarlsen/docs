@@ -37,6 +37,7 @@
         "group": "Sponsorships",
         "pages": [
           "sponsorships/sponsors",
+          "sponsorships/sponsor-page",
           "sponsorships/activities",
           "sponsorships/partnership-valuations",
           "sponsorships/packages",

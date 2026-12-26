@@ -1,0 +1,81 @@
+---
+title: 'Sponsor Page'
+description: 'One page per sponsor with a timeline of activities, stage changes and proposals, plus the sponsor’s activities, contacts, packages and valuations.'
+'og:title': 'Sponsor Page & Timeline | Valiyou'
+---
+
+## Sponsor Page
+
+**Everything about one sponsor in one place.** The sponsor page answers two questions: what has happened with this sponsor, and what is next?
+
+## Opening a Sponsor Page
+
+- On the **Sponsors** page, click the sponsor’s **logo or name** on its card (in both List and Pipeline view), or choose **Open** in the card’s three-dot menu
+- On the **Activities** page, click the sponsor’s name in a row
+- On a sponsor card, click the **Activities** row
+
+<Note>
+  **Plan Required**: Professional or Enterprise plan **Permission Required**: Sponsors permission or
+  Admin access
+</Note>
+
+## Header
+
+The header shows the sponsor’s logo, name and website, and on the right:
+
+- **Stage**: change the pipeline stage directly (Lead, Proposal, Negotiation, Closed Won, Closed Lost)
+- **Add** button: changes with the tab — Add activity on Timeline and Activities, Add contact on Contacts, Add package on Packages & proposals
+- **Edit**: opens the sponsor form
+
+The breadcrumb above the tabs shows where you are (for example Sponsors › Jyske Bank › Valuations › Reports). Click any part of it to go one level up.
+
+## Tabs
+
+| Tab                      | What you see                                                                                      |
+| ------------------------ | ------------------------------------------------------------------------------------------------- |
+| **Timeline**             | Upcoming activities and the sponsor’s history (default)                                           |
+| **Activities**           | The sponsor’s activities with the same filters as the [Activities](/sponsorships/activities) page |
+| **Contacts**             | The sponsor’s contacts — add, edit, set as primary or delete                                      |
+| **Packages & proposals** | The sponsor’s packages with status, sent date and price (Enterprise)                              |
+| **Valuations**           | The sponsor’s partnership valuations                                                              |
+
+Tabs you don’t have access to are hidden: Activities needs the Activities permission, Packages & proposals the Packages permission and an Enterprise plan, and Valuations the Sponsor Valuations permission.
+
+## Timeline
+
+### Upcoming
+
+At the top, the **Upcoming** box lists the sponsor’s open activities by due date, with who is responsible. Overdue activities are shown in red. Click an activity to open it. If there are more than five, **Show all** opens the Activities tab.
+
+### History
+
+Below, the history is grouped by month, newest first:
+
+- **Completed activities**
+- **Stage changes**, and changes to the value and name
+- **Proposals** sent, viewed, approved or rejected
+- When the sponsor was created
+
+**Milestones** — stage changes, approved or rejected proposals and the sponsor being created — are highlighted with a coloured marker: green for won or approved, red for lost or rejected. Everything else is shown as a compact line.
+
+Use the filter to show only activities, changes or proposals.
+
+<Info>
+  Stage, value and name changes come from the audit log, so the history only shows changes made
+  after the audit log started recording them.
+</Info>
+
+## Valuations
+
+The **Valuations** tab opens the sponsor’s partnership valuations. The sponsor’s header and tabs stay at the top, and the valuation pages — Dashboard, Valuations, Reports and Guests — appear as a second row below the header.
+
+Guest users are not affected: they keep their own guest area with only the valuations shared with them.
+
+## Activities on the Sponsor Card
+
+Each sponsor card on the Sponsors page has an **Activities** row with a small timeline: green dots for the latest completed activities and a ring for the next one (red when overdue). Hover over a dot to see the activity and its date. Click the row to open the sponsor page.
+
+## AI Assistant and MCP
+
+- AI tools connected through [MCP](/platform/mcp) are asked to log offers, meetings, calls and follow-ups as **activities**, so they appear on the timeline
+- `get_sponsor` returns the sponsor’s 20 most recent changes to name, stage and value
