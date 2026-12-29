@@ -53,6 +53,7 @@ The Audit Log page has three main sections:
 - User filter dropdown
 - Action filter dropdown
 - Table filter dropdown
+- Source filter dropdown (Web, MCP, API key, AI chat and insights)
 - Date range picker (start and end dates)
 
 ### Audit Log Table
@@ -85,6 +86,8 @@ Comprehensive table showing all logged changes.
 
 - User email address
 - Example: john.doe@company.com
+- **MCP** badge: the change was made by an AI assistant connected via MCP
+- **AI** badge: AI chat or AI insights usage (shown when the Source filter includes it)
 - Sortable column
 - Filterable via dropdown
 
@@ -175,11 +178,20 @@ Comprehensive filtering to find specific audit log entries.
 - Filters by log creation date
 - Both dates inclusive
 
+**Source Dropdown**:
+
+- **All sources (without AI chat)** (default): every change except AI chat and AI insights usage
+- **Web**: changes made in Valiyou
+- **MCP**: changes made by an AI assistant connected via MCP
+- **API key**: changes made via the REST API
+- **AI chat and insights**: questions to the AI assistant and AI insights runs. They are hidden by default because they are usage, not changes to your data
+
 ### Filter Behavior
 
 **Real-time Filtering**:
 
-- Filters apply instantly (no submit button)
+- Filters apply instantly (no submit button) and search the whole audit log, not just the page you see
+- Changing a filter goes back to page 1
 - Multiple filters combine with AND logic
 - Empty filter = no restriction
 
@@ -298,7 +310,7 @@ Download audit log entries as CSV file for compliance reporting or external anal
 **CSV Contents**:
 
 - Headers: Date & Time, User, Action, Table, Changes
-- Rows: All currently visible entries (respects filters!)
+- Rows: every entry that matches the filters, across all pages (up to 5,000 rows)
 - Format: Standard CSV (comma-separated)
 - Filename: `audit-logs-YYYY-MM-DD.csv`
 
@@ -309,8 +321,8 @@ Download audit log entries as CSV file for compliance reporting or external anal
 ```
 
 <Info>
-  **Filtered Export**: Export only includes entries currently visible after applying filters. Use
-  filters to export specific subsets.
+  **Filtered Export**: Export includes every entry that matches the filters, not only the page you
+  see. Use filters to export specific subsets.
 </Info>
 
 **Use Cases**:

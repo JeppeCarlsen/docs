@@ -64,7 +64,7 @@ MCP (Model Context Protocol) is an open standard that lets AI assistants securel
 - ✅ **Review drafts**: It lists draft valuations, summarizes them, and approves after your confirmation
 - 📊 **Inventory overview**: It summarizes your sponsorship items, categories, tiers, and events
 - 📁 **Documents**: It lists your documents, fetches download links, and renames documents
-- ✉️ **Send proposals**: It emails a sponsorship proposal to the sponsor's contacts (admin toggle required)
+- ✉️ **Send proposals**: It emails a sponsorship proposal to the sponsor's contacts (admin toggle required). Only contacts of the sponsor can receive it
 - 📈 **Analytics**: It summarizes your sponsorship revenue trend, package pipeline, and top sponsors (Enterprise plan)
 
 <Note>
@@ -149,11 +149,11 @@ The MCP tab includes a ready-made **AI instructions** card — a short guide you
 
 ### Partnerships & Sponsorships
 
-- **Sponsors**: List sponsors, view details with contacts and packages, create and update sponsors. The assistant keeps the sponsor's pipeline stage (Lead, Proposal, Negotiation, Closed Won, Closed Lost) in step with the deal and puts people at the sponsor in its contacts. When the assistant adds a website to a sponsor without a logo, the logo is fetched automatically from the website — the same as **Fetch Logo** in the app. An existing logo is never replaced
+- **Sponsors**: List sponsors, view details with contacts and packages, create and update sponsors. The assistant keeps the sponsor's pipeline stage (Lead, Proposal, Negotiation, Closed Won, Closed Lost) in step with the deal, can change the order of the cards within a stage on the Pipeline board, and puts people at the sponsor in its contacts. When the assistant adds a website to a sponsor without a logo, the logo is fetched automatically from the website — the same as **Fetch Logo** in the app. An existing logo is never replaced
 - **Activities**: List and log [activities](/sponsorships/activities) — calls, meetings, tasks, deadlines, emails and lunches — linked to a sponsor and its contacts; mark them done or reopen them. Offers, meetings and agreements are logged as dated activities. Activities cannot be deleted via MCP
-- **Packages**: List sponsorship packages, create and update them (including which events they cover), approve or reject (admin/approver only). When a new draft replaces an older one, the assistant archives the older package
+- **Packages**: List sponsorship packages, create and update them (including which events they cover), approve or reject (admin/approver only). Each package comes with a link to its PDF preview in Valiyou (you must be logged in). When a new draft replaces an older one, the assistant archives the older package
 - **Package contents**: Put inventory items in a draft package with a quantity per item — just like the Package Builder, this reserves the items and updates the package cost and coverage. Setting an item's quantity to 0 removes it
-- **Inventory**: Get a full overview of items, availability, categories, tiers, and events; create and update items, and retire items you no longer sell (they stay in existing packages and history)
+- **Inventory**: Get a full overview of items, availability, categories, tiers, and events; create and update items, and retire items you no longer sell (they stay in existing packages and history). Retired items, categories, tiers and events are only included when the assistant asks for them
 - **Proposals**: Email a package proposal (with its PDF link) to the sponsor's contacts — only when the send-proposal toggle is enabled (see below)
 - **Analytics**: Revenue trend, package pipeline, top sponsors, and a revenue summary (Enterprise plan)
 
@@ -246,22 +246,26 @@ An Admin can enable proposal sending per organization:
 
 The AI assistant is always limited by the connected user's permissions:
 
-| Action                                  | Requirement                                    |
-| --------------------------------------- | ---------------------------------------------- |
-| **View valuations**                     | Valuations view permission                     |
-| **Create/update valuations**            | Valuations edit permission                     |
-| **Approve valuations**                  | Approver permission                            |
-| **View/create partnership valuations**  | Sponsors + Sponsor Valuations permission       |
-| **View sponsors/packages**              | Sponsorships view permission                   |
-| **Manage sponsors/packages**            | Sponsorships edit permission                   |
-| **Approve/reject packages**             | Admin or approver                              |
-| **View documents**                      | Documents view permission                      |
-| **Organize documents**                  | Documents edit permission                      |
-| **View analytics**                      | Analytics view permission + Enterprise plan    |
-| **View master data (address, CVR/VAT)** | Organisation view permission                   |
-| **Send proposals**                      | Edit permission + "Send proposals" toggle (on) |
-| **Delete records**                      | Edit permission + "Allow deletion" toggle (on) |
-| **Any action**                          | Blocked for demo organizations                 |
+| Action                                  | Requirement                                         |
+| --------------------------------------- | --------------------------------------------------- |
+| **View valuations**                     | Valuations view permission                          |
+| **Create/update valuations**            | Valuations edit permission                          |
+| **Approve valuations**                  | Approver permission                                 |
+| **View/create partnership valuations**  | Sponsors + Sponsor Valuations permission            |
+| **View sponsors**                       | Sponsors permission                                 |
+| **Manage sponsors and pipeline order**  | Sponsors permission                                 |
+| **View packages**                       | Sponsors, Packages or Proposals permission          |
+| **Create/update packages**              | Packages permission                                 |
+| **Approve/reject packages**             | Proposals permission + Admin or approver            |
+| **View inventory**                      | Sponsors, Inventory or Packages permission          |
+| **Manage inventory**                    | Inventory permission (events: also Packages)        |
+| **View documents**                      | Documents view permission                           |
+| **Organize documents**                  | Documents edit permission                           |
+| **View analytics**                      | Analytics view permission + Enterprise plan         |
+| **View master data (address, CVR/VAT)** | Organisation view permission                        |
+| **Send proposals**                      | Proposals permission + "Send proposals" toggle (on) |
+| **Delete records**                      | Edit permission + "Allow deletion" toggle (on)      |
+| **Any action**                          | Blocked for demo organizations                      |
 
 ## Common Use Cases
 
@@ -419,6 +423,14 @@ The AI assistant is always limited by the connected user's permissions:
 </AccordionGroup>
 
 ## Changelog
+
+### December 29, 2026 (v1.5)
+
+- **Permissions follow the app**: Creating and editing packages needs the Packages permission, sending, approving and rejecting proposals needs the Proposals permission (approve and reject also the Approver role), and inventory needs the Inventory permission — the same as in Valiyou. Before, the Sponsors permission was enough
+- **Proposal recipients**: Proposals can only be sent to contacts of the sponsor; add a new person as a contact first
+- **Pipeline order**: The assistant can change the order of the cards within a pipeline stage
+- **PDF preview link**: Packages come with a link to their PDF preview in Valiyou
+- **Retired inventory**: The assistant can include retired items, categories, tiers and events when it needs them
 
 ### December 27, 2026 (v1.4)
 
