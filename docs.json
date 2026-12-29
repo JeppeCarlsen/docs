@@ -34,12 +34,18 @@
         "icon": "rocket"
       },
       {
-        "group": "Sponsorships",
+        "group": "Pipeline",
         "pages": [
           "sponsorships/sponsors",
           "sponsorships/sponsor-page",
           "sponsorships/activities",
-          "sponsorships/partnership-valuations",
+          "sponsorships/partnership-valuations"
+        ],
+        "icon": "filter"
+      },
+      {
+        "group": "Sponsorships",
+        "pages": [
           "sponsorships/packages",
           "sponsorships/inventory/inventory",
           "sponsorships/inventory/settings",
