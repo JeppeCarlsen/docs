@@ -1,0 +1,134 @@
+---
+title: 'Inbox'
+description: 'Log emails with your sponsors in Valiyou by putting your personal BCC address in BCC. Emails are linked to the right sponsor automatically and become part of the sponsor history.'
+'og:title': 'Inbox: Log Sponsor Emails with BCC | Valiyou'
+---
+
+## Inbox
+
+**Keep every email with your sponsors in one shared place.** When you send or forward an email with your personal BCC address in BCC, Valiyou stores it in the Inbox, links it to the right sponsor and adds it to the sponsor's history. When a colleague leaves, their sponsor emails stay with the organization.
+
+## Accessing the Inbox
+
+Navigate to **Pipeline** → **Inbox** from the sidebar.
+
+<Note>
+  **Plan Required**: Professional or Enterprise plan **Permission Required**: Inbox permission or
+  Admin access
+</Note>
+
+<Tip>
+  Admins always have access. Other team members need the **Inbox** permission, which you find under
+  **Pipeline** when you edit a member's permissions on the Users page.
+</Tip>
+
+## Your BCC Address
+
+Every user has one personal BCC address per organization. It looks like this:
+
+`your-organization-k9e1d3foox08ygyjoxw0alsp@in.valiyou.io`
+
+The first part is your organization's name, so you can tell your addresses apart if you work in several organizations. The long code is personal: it tells Valiyou who logged the email.
+
+You find your address in two places:
+
+- At the top of the **Inbox** page. Click the close button (X) to hide the card; the **BCC address** button next to the page title brings it back.
+- On your **Profile** page, under **Email logging**.
+
+Both places have:
+
+- **Copy**: copies the address
+- **Save as contact**: downloads a contact card named "Valiyou Inbox - your organization". Add it to your address book and your mail program suggests the address when you type "Valiyou" in BCC.
+
+<Warning>
+  Keep the address to yourself. Anyone who has it can add emails to your organization's Inbox. If it
+  has been shared by mistake, create a new one on your Profile page with **New address**. The old
+  address stops working at once, so update your address book and any automatic BCC rule afterwards.
+</Warning>
+
+## Logging an Email
+
+- **Email you send**: put your BCC address in **BCC**. The sponsor does not see it.
+- **Email you receive**: forward it to your BCC address. Valiyou reads the original sender from the forwarded message.
+- **Replies from the sponsor** are not logged by themselves. BCC or forward them too.
+
+The email appears in the Inbox within a few seconds.
+
+### Automatic BCC
+
+Most mail programs can add your BCC address to every email you send, so you never forget it.
+
+- **Gmail**: Gmail has no built-in automatic BCC. Use a browser extension for automatic BCC, or a Google Workspace routing rule set up by your administrator.
+- **Outlook (desktop, Windows)**: create a rule under **Rules** → **Manage Rules & Alerts** → **New Rule** → **Apply rule on messages I send**, with the action **Cc the message to people or public group**. Outlook only supports Cc in rules; logging works the same way, but the sponsor can see the address. Use a BCC add-in if that is not acceptable.
+- **Apple Mail**: there is no built-in automatic BCC; save the address as a contact and add it by typing "Valiyou" in BCC.
+
+<Tip>
+  Only log emails that belong to the sponsor relationship. Private or HR-related emails should not
+  be sent to your BCC address. If one is logged by mistake, delete it in the Inbox.
+</Tip>
+
+## How Emails Are Linked to a Sponsor
+
+Valiyou looks at everyone on the email (from, to, cc and the sender of a forwarded message):
+
+1. **Contact match**: if one of them is a contact of exactly one sponsor, the email is linked to that sponsor.
+2. **Domain match**: otherwise, if an email domain matches exactly one sponsor's website (for example `name@carlsberg.dk` and the website `carlsberg.dk`), the email is linked to that sponsor.
+
+Free email domains like gmail.com or hotmail.com never count, and neither does your own organization's domain.
+
+If no sponsor or more than one sponsor matches, the email is **Not linked**. You then link it yourself (see below).
+
+<Tip>
+  Keep one sponsor per company and add the people you write with as contacts. Then emails are linked
+  automatically. If you create several sponsors with the same website (for example one per
+  campaign), emails from that company cannot be linked automatically.
+</Tip>
+
+## Who Can See What
+
+- **Linked emails** are shared with everyone in the organization who has the Inbox permission.
+- **Not linked emails** are private: only the person who logged them sees them. They are deleted automatically after 30 days if nobody links them.
+
+## The Inbox Page
+
+The Inbox works like a mail program: the list of emails on the left, the open email on the right.
+
+Each email in the list shows the sponsor's logo (or the sender's initials), the sender, the time, the subject, the first lines of the text and the sponsor. An amber dot marks emails that are not linked yet.
+
+### Filters
+
+- **Sponsor**: all sponsors, **Not linked** (your own emails waiting for a sponsor) or one sponsor
+- **Person**: **Me** (the default), everyone, or a colleague who logged emails
+- **Search**: searches subject, people and text
+
+The number next to **Inbox** in the menu is how many of your own emails are not linked yet.
+
+### Linking or Moving an Email
+
+At the top of the open email you see which sponsor it belongs to. To link it, or to move it to another sponsor:
+
+1. Choose the sponsor in the list. Choose **Create sponsor** to add a new one first.
+2. Optionally tick **Also add … as a contact** to add the other person on the email as a contact of that sponsor. Future emails from them are then linked automatically.
+3. Click **Link** (or **Move**).
+
+### Deleting an Email
+
+Click the trash icon at the top of the open email. You can always delete emails you logged yourself. Admins and users who can edit sponsors can also delete emails logged by colleagues. Deleting an email also deletes its activity.
+
+Attachments are not stored. Only their names are shown.
+
+## Emails in Activities and on the Sponsor Page
+
+Every linked email also becomes an **Email activity**, marked as done on the date it was sent and assigned to the person who logged it. Click it in **Activities** to open the email in the Inbox.
+
+On the [sponsor page](/sponsorships/sponsor-page), the **Emails** tab shows all emails linked to that sponsor, from everyone in the organization.
+
+## AI and MCP
+
+When you connect an AI assistant through [MCP](/platform/mcp), it can see your personal BCC address. Ask it to draft an email to a sponsor contact, and it puts your BCC address in BCC so the email is logged when you send it. The logged emails themselves are not available to AI assistants.
+
+## Related
+
+- [Activities](/sponsorships/activities)
+- [Sponsor page](/sponsorships/sponsor-page)
+- [Sponsors](/sponsorships/sponsors)

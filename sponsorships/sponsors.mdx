@@ -1,6 +1,6 @@
 ---
 title: 'Sponsors'
-description: 'Manage sponsor relationships, contacts, and values. Track status, monitor proposals, and organize portfolios with Active, Inactive, and Archived statuses.'
+description: 'Manage sponsor relationships, contacts, and values. Track status, monitor proposals, and follow every sponsor through the pipeline from Lead to Closed Won — or Archived.'
 'og:title': 'Sponsor CRM & Relationship Management | Valiyou'
 ---
 
@@ -36,7 +36,7 @@ Masonry grid layout showing all sponsor cards with:
 
 - Logo and company name
 - Sponsorship value
-- Status (Active, Inactive, Archived)
+- Pipeline stage (Lead, Proposal, Negotiation, Closed Won, Closed Lost, Archived)
 - Contact count
 - Pending proposals (if Packages access enabled)
 - Website link
@@ -73,7 +73,7 @@ If you don't have any sponsors yet, you'll see:
 
 **Sorting:**
 
-1. **By Status**: Active → Inactive → Archived
+1. **By Stage**: Closed Won → Negotiation → Proposal → Lead → Closed Lost → Archived
 2. **Within Status**: Highest sponsorship value first
 
 <Tip>
@@ -118,9 +118,8 @@ Each sponsor card displays comprehensive information:
 
 **Status Badge**:
 
-- **Active**: Green badge
-- **Inactive**: Gray badge
-- **Archived**: Gray badge (card has 50% opacity)
+- Shows the sponsor's pipeline stage
+- Closed Lost and Archived cards are dimmed (50% opacity)
 
 **Contact Count**:
 
@@ -169,7 +168,7 @@ Three tabs for different information types:
 - **Name** (required) - Company/organization name
 - **Sponsorship Value** - Annual sponsorship value in base currency
 - **Linked Value Toggle** - Automatically sync value with approved packages
-- **Status** - Active, Inactive, or Archived
+- **Status** - The pipeline stage: Lead, Proposal, Negotiation, Closed Won, Closed Lost or Archived
 - **Notes** - Internal notes about the sponsor
 
 <Tip>
@@ -363,7 +362,7 @@ Each contact displays:
 - PDF documents sent to sponsors
 
 **🛡️ Alternative to Deletion:**
-Instead of deleting, consider changing the sponsor status to **"Archived"**. This preserves all historical data while hiding the sponsor from active lists.
+Instead of deleting, consider moving the sponsor to **Archived**. This keeps all history (activities, emails, proposals) while putting the sponsor away.
 
 This action is **permanent and cannot be undone**. Always export important data before deleting.
 
@@ -383,34 +382,29 @@ If the sponsor has packages, the modal displays:
 
 <Info>If no packages are linked, this section is hidden.</Info>
 
-## Sponsor Status
+## Sponsor Status (Pipeline Stages)
 
-Three status types to organize sponsors:
+A sponsor's status is its pipeline stage. There are six:
 
-### Active
+| Stage           | Meaning                                                        |
+| --------------- | -------------------------------------------------------------- |
+| **Lead**        | A possible sponsor you are in contact with (the default)       |
+| **Proposal**    | An offer is out                                                |
+| **Negotiation** | You are negotiating terms                                      |
+| **Closed Won**  | The sponsor has agreed                                         |
+| **Closed Lost** | The deal did not happen (card dimmed)                          |
+| **Archived**    | Put away — from any stage — but kept with all history (dimmed) |
 
-- **Meaning**: Current, active sponsor relationship
-- **Badge**: Green "Active"
-- **Display**: Normal opacity, sorted first
-- **Use Case**: All current sponsors
+### The Pipeline Board
 
-### Inactive
+Switch the Sponsors page to **Pipeline** (next to **List**) to see one column per stage. Drag a card to another column to change its stage, or up and down to change the order within a column.
 
-- **Meaning**: Temporarily inactive or between contracts
-- **Badge**: Gray "Inactive"
-- **Display**: Normal opacity, sorted after Active
-- **Use Case**: Past sponsors you may work with again
-
-### Archived
-
-- **Meaning**: Permanently archived relationships
-- **Badge**: Gray "Archived"
-- **Display**: 50% opacity, sorted last
-- **Use Case**: Historical records, no longer relevant
+**Archived** is the lower half of the **Closed Lost** column: the column is split in two, with Closed Lost on top and Archived below. The Archived section is dimmed and shows only a count, not a total value. Drag any card into Archived to put it away, and drag it out again to bring it back to a stage.
 
 <Tip>
-  Use "Inactive" for sponsors between contracts, "Archived" for permanently closed relationships.
-  This helps keep your active sponsor list clean while maintaining history.
+  Archiving keeps everything: activities, logged emails, proposals and valuations stay on the
+  sponsor. Use Closed Lost for deals that did not happen and Archived for sponsors you no longer
+  work with.
 </Tip>
 
 ## Linked Value Feature
