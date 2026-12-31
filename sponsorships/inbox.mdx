@@ -69,14 +69,22 @@ Most mail programs can add your BCC address to every email you send, so you neve
 
 ## How Emails Are Linked to a Sponsor
 
-Valiyou looks at everyone on the email (from, to, cc and the sender of a forwarded message):
+When you send or forward an email from your own address, Valiyou looks at everyone on the email (from, to, cc and the sender of a forwarded message):
 
 1. **Contact match**: if one of them is a contact of exactly one sponsor, the email is linked to that sponsor.
 2. **Domain match**: otherwise, if an email domain matches exactly one sponsor's website (for example `name@carlsberg.dk` and the website `carlsberg.dk`), the email is linked to that sponsor.
 
-Free email domains like gmail.com or hotmail.com never count, and neither does your own organization's domain.
+Free email domains like gmail.com or hotmail.com never count, and neither do your organization's own domains.
 
 If no sponsor or more than one sponsor matches, the email is **Not linked**. You then link it yourself (see below).
+
+<Note>
+  To protect against forged emails, Valiyou checks that the sender really sent the email. An email
+  from your own side (your address or a colleague's in Valiyou) is linked as described above. An
+  email from anyone else is only linked by its sender's own address, and an email whose sender
+  cannot be verified stays **Not linked** until you link it yourself. If you send from an address
+  that is not your Valiyou login and not on your colleagues' domain, link those emails yourself.
+</Note>
 
 <Tip>
   Keep one sponsor per company and add the people you write with as contacts. Then emails are linked
@@ -111,6 +119,8 @@ At the top of the open email you see which sponsor it belongs to. To link it, or
 2. Optionally tick **Also add … as a contact** to add the other person on the email as a contact of that sponsor. Future emails from them are then linked automatically.
 3. Click **Link** (or **Move**).
 
+You can always move emails you logged yourself. Admins and users who can edit sponsors can also move emails logged by colleagues.
+
 ### Deleting an Email
 
 Click the trash icon at the top of the open email. You can always delete emails you logged yourself. Admins and users who can edit sponsors can also delete emails logged by colleagues. Deleting an email also deletes its activity.
@@ -119,7 +129,7 @@ Attachments are not stored. Only their names are shown.
 
 ## Emails in Activities and on the Sponsor Page
 
-Every linked email also becomes an **Email activity**, marked as done on the date it was sent and assigned to the person who logged it. Click it in **Activities** to open the email in the Inbox.
+Every linked email also becomes an **Email activity**, marked as done on the date it was sent and assigned to the person who logged it. Click it in **Activities** to open the email in the Inbox; on a sponsor page it opens on the sponsor's **Emails** tab.
 
 On the [sponsor page](/sponsorships/sponsor-page), the **Emails** tab shows all emails linked to that sponsor, from everyone in the organization.
 
