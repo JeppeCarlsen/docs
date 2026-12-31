@@ -64,6 +64,7 @@
           "platform/company",
           "platform/audit-log",
           "platform/settings/general",
+          "platform/settings/base-currency",
           "platform/settings/brand-values",
           "platform/settings/negotiator",
           "guides/valuations/cpm-benchmarks",

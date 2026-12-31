@@ -1,6 +1,6 @@
 ---
 title: 'Settings - Platform'
-description: 'Configure organization base currency and platform settings. Set default currency for valuations, sponsorships, and reports with multi-currency support.'
+description: 'Configure base currency, date format, number format, timezone and language for your organization. Used across valuations, sponsorships, reports and proposal PDFs.'
 'og:title': 'Settings - Platform - Base Currency & Financial Configuration | Valiyou'
 ---
 
@@ -62,6 +62,34 @@ Select your organization's default currency for all financial calculations and d
   **Existing Data**: Changing currency does NOT convert existing values. Only affects new records.
   Existing valuations and packages keep their original currency.
 </Warning>
+
+## Date Format, Number Format, Timezone and Language
+
+On the same tab you set how dates and numbers are shown for your organization:
+
+- **Base Date Format**: for example `DD-MM-YYYY` (31-12-2026), `MM/DD/YYYY` or `YYYY-MM-DD`
+- **Base Number Format**: for example `1.234,56` (European), `1,234.56` (US/UK), `1 234,56` (French) or `1'234.56` (Swiss)
+- **Base Timezone**: used for times, for example in audit trails
+- **Base Language**: the organization's default language
+
+Each setting has its own save button.
+
+### Where the formats are used
+
+Your date and number formats are used everywhere your organization's data is shown:
+
+- Valuations, the valuation list and reports (dates, reach, impressions and other figures)
+- Inventory, packages and proposals (prices and quantities)
+- Activity and audit logs (dates and times in your timezone)
+- New proposal PDFs and draft PDFs (amounts and the date)
+
+<Note>
+  A proposal that was already sent keeps the format it was sent with. Valiyou never changes a sent
+  proposal.
+</Note>
+
+Valiyou's own prices and dates, such as on the **Billing** page and in emails from Valiyou, follow
+each user's own language instead (set on the [profile page](/platform/user-profile)).
 
 ## Permission Requirements
 
